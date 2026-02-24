@@ -215,6 +215,14 @@ ul {
   margin-bottom: 20px;
 }
 
+.hero-slogan {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.02em;
+  margin-bottom: 16px;
+}
+
 .hero-subtitle {
   font-size: 1.125rem;
   color: var(--text-secondary);
